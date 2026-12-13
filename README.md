@@ -4,7 +4,7 @@ This repository provides **252 visual result triplets** from the segmentation st
 
 > **A Framework for Diabetic Foot Ulcer Assessment Integrating Segmentation, Interpretable PWAT Scoring, and Exploratory Phototype-Stratified Analysis**
 >
-> Marcelo Márquez-Sandoval, Benjamín Morales Carvajal, Julio Sotelo Parraguez, and Ana Aguilera
+> Marcelo Márquez-Sandoval, Julio Sotelo Parraguez, and Ana Aguilera
 >
 > *Submitted to IEEE Access*
 
