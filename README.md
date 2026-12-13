@@ -68,8 +68,7 @@ If you use this material, please cite the accompanying article:
 @article{marquez2026dfu_framework,
   title   =  {A Framework for Image-Based Diabetic Foot Ulcer Assessment with Segmentation, {PWAT} Scoring, and Exploratory {ITA}-Based
              Phototype Approximation},
-  author  = {M{\'a}rquez-Sandoval, Marcelo and Morales Carvajal, Benjam{\'i}n
-             and Sotelo Parraguez, Julio and Aguilera, Ana},
+  author  = {M{\'a}rquez-Sandoval, Marcelo and Sotelo Parraguez, Julio and Aguilera, Ana},
   journal = {IEEE Access},
   year    = {2026},
   note    = {Submitted}
